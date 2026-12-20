@@ -1,0 +1,5 @@
+Build check performed in the package-generation environment.
+Return code: 0
+Compiler output:
+
+This does not replace testing on the student's Windows/MinGW computer.
