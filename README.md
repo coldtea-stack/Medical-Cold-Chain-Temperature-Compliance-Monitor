@@ -172,11 +172,8 @@ Run with `make test`. Record the actual number of passed/failed tests after runn
 
 ## 13. Student information
 
-- Student name: [Enter your name]
-- Roll number: [Enter roll number]
-- Division/batch: [Enter division]
-- GitHub repository: [Add after publishing]
+- Student name: Bhairavi Bonde 
+- Roll number: 62
+- Division/batch:A
+- GitHub repository: https://github.com/coldtea-stack/Medical-Cold-Chain-Temperature-Compliance-Monitor
 
-## 14. Academic integrity
-
-Understand and be prepared to explain every module and test. Maintain your own Git history and make changes yourself. Do not submit another student's design or code as your own.
