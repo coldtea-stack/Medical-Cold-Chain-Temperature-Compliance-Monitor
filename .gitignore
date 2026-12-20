@@ -8,3 +8,7 @@ data/*.csv
 reports/*.txt
 .vscode/
 .idea/
+START_HERE.md
+docs/VIVA_GUIDE.md
+docs/local_build_check.txt
+
